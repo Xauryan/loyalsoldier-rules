@@ -1,6 +1,6 @@
 # Output name<TAB>Loyalsoldier geosite categories<TAB>Optional Loyalsoldier Clash CIDR asset
 Advertising	category-ads
-Domestic	geolocation-cn cloudflare-cn
+Domestic	geolocation-cn cloudflare-cn category-ai-cn category-bank-cn category-entertainment-cn category-media-cn category-social-media-cn bilibili baidu tencent jd netease xiaomi meituan
 LocalNetwork	private	lancidr.txt
 AI	category-ai-!cn google-gemini anthropic openai github-copilot
 Google	google
