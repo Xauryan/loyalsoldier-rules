@@ -1,0 +1,12 @@
+# Output name<TAB>Loyalsoldier geosite categories<TAB>Optional Loyalsoldier Clash CIDR asset
+Advertising	category-ads
+Domestic	geolocation-cn cloudflare-cn
+LocalNetwork	private	lancidr.txt
+AI	category-ai-!cn google-gemini anthropic openai github-copilot
+Google	google
+Platform	apple icloud microsoft bing onedrive
+Media	category-entertainment category-social-media-!cn youtube netflix disney spotify tiktok tmdb telegram discord whatsapp slack	telegramcidr.txt
+Work	category-dev github gitlab docker jetbrains cloudflare microsoft-dev
+Gaming	category-games-!cn
+Finance	category-finance category-cryptocurrency stripe paypal visa binance okx
+Download	category-public-tracker dropbox mega pikpak synology terabox

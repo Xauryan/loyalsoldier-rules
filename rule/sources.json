@@ -1,0 +1,77 @@
+{
+  "geosite": {
+    "tag": "202612032204",
+    "sha256": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece"
+  },
+  "clash_rules": {
+    "tag": "202612032237"
+  },
+  "rules": {
+    "Advertising": {
+      "clash": 849,
+      "surge": 849,
+      "clash_regex_skipped": 1,
+      "surge_regex_skipped": 1
+    },
+    "Domestic": {
+      "clash": 5577,
+      "surge": 5574,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 3
+    },
+    "LocalNetwork": {
+      "clash": 160,
+      "surge": 160,
+      "clash_regex_skipped": 1,
+      "surge_regex_skipped": 1
+    },
+    "AI": {
+      "clash": 224,
+      "surge": 223,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 1
+    },
+    "Google": {
+      "clash": 1081,
+      "surge": 1079,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 2
+    },
+    "Platform": {
+      "clash": 2436,
+      "surge": 2436,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 0
+    },
+    "Media": {
+      "clash": 2885,
+      "surge": 2875,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 10
+    },
+    "Work": {
+      "clash": 777,
+      "surge": 776,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 1
+    },
+    "Gaming": {
+      "clash": 887,
+      "surge": 884,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 3
+    },
+    "Finance": {
+      "clash": 1310,
+      "surge": 1310,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 0
+    },
+    "Download": {
+      "clash": 328,
+      "surge": 328,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 0
+    }
+  }
+}

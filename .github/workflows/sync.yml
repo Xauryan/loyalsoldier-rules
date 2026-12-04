@@ -1,0 +1,53 @@
+name: 更新 Loyalsoldier 规则
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 0 * * *'
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync.yml'
+      - 'categories.tsv'
+      - 'sync_rules.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-loyalsoldier
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: 下载同一版本的资产并生成规则
+        run: |
+          set -euo pipefail
+          geosite_repo=Loyalsoldier/v2ray-rules-dat
+          clash_repo=Loyalsoldier/clash-rules
+          geosite_tag=$(gh api "repos/$geosite_repo/releases/latest" --jq '.tag_name')
+          clash_tag=$(gh api "repos/$clash_repo/releases/latest" --jq '.tag_name')
+          source_dir=$(mktemp -d)
+          gh release download "$geosite_tag" --repo "$geosite_repo" --dir "$source_dir" \
+            --pattern geosite.dat --pattern geosite.dat.sha256sum
+          gh release download "$clash_tag" --repo "$clash_repo" --dir "$source_dir" \
+            --pattern lancidr.txt --pattern telegramcidr.txt
+          python3 sync_rules.py --source "$source_dir" --geosite-tag "$geosite_tag" --clash-tag "$clash_tag"
+      - name: 提交并发布规则
+        run: |
+          git add rule
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update Loyalsoldier rules'
+          git push origin HEAD:main
