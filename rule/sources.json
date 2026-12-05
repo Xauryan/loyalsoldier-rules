@@ -1,15 +1,15 @@
 {
   "geosite": {
-    "tag": "202612032204",
-    "sha256": "588e797a3ea26dabfe6f3795a06c53568746297a89528534b53214f7b89bfece"
+    "tag": "202612042204",
+    "sha256": "e65ccf5bca015565328595689aff7ccd88ab86e34b34048a9e62df21e80c99b4"
   },
   "clash_rules": {
-    "tag": "202612032237"
+    "tag": "202612042234"
   },
   "rules": {
     "Advertising": {
-      "clash": 849,
-      "surge": 849,
+      "clash": 851,
+      "surge": 851,
       "clash_regex_skipped": 1,
       "surge_regex_skipped": 1
     },
@@ -26,8 +26,8 @@
       "surge_regex_skipped": 1
     },
     "AI": {
-      "clash": 224,
-      "surge": 223,
+      "clash": 228,
+      "surge": 227,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 1
     },
