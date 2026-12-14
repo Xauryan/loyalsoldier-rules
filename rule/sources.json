@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612122204",
-    "sha256": "eebe2743c40a65d3197f272c853bfd48cde5a4b86fb40f0d6c55ec3ad46b23cb"
+    "tag": "202612132204",
+    "sha256": "61fbf109bab87f69b73d0afe40b40776945e51bbab8193e1fd794de344bb38e0"
   },
   "clash_rules": {
-    "tag": "202612122234"
+    "tag": "202612132234"
   },
   "rules": {
     "Advertising": {
