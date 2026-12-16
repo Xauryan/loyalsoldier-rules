@@ -1,21 +1,21 @@
 {
   "geosite": {
-    "tag": "202612142204",
-    "sha256": "338ee3a952623c7e8d62e59ee1076bb43f645a124fac749a8e0e66d8687ba196"
+    "tag": "202612152204",
+    "sha256": "667ed5a15a2697a0202cd929505998cd735953a5e6d00cabce1fe687e5ea77c1"
   },
   "clash_rules": {
-    "tag": "202612142235"
+    "tag": "202612152236"
   },
   "rules": {
     "Advertising": {
-      "clash": 857,
-      "surge": 857,
+      "clash": 856,
+      "surge": 856,
       "clash_regex_skipped": 1,
       "surge_regex_skipped": 1
     },
     "Domestic": {
-      "clash": 6761,
-      "surge": 6758,
+      "clash": 6759,
+      "surge": 6756,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
@@ -26,14 +26,14 @@
       "surge_regex_skipped": 1
     },
     "AI": {
-      "clash": 239,
-      "surge": 238,
+      "clash": 240,
+      "surge": 239,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 1
     },
     "Google": {
-      "clash": 1088,
-      "surge": 1086,
+      "clash": 1090,
+      "surge": 1088,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 2
     },
@@ -44,8 +44,8 @@
       "surge_regex_skipped": 0
     },
     "Media": {
-      "clash": 2885,
-      "surge": 2875,
+      "clash": 2886,
+      "surge": 2876,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 10
     },
