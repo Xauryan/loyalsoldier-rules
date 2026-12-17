@@ -4,6 +4,7 @@ Domestic	geolocation-cn cloudflare-cn category-ai-cn category-bank-cn category-e
 LocalNetwork	private	lancidr.txt
 AI	category-ai-!cn google-gemini anthropic openai github-copilot
 Google	google
+GooglePlayCN	google-play@cn
 Platform	apple icloud microsoft bing onedrive
 Media	category-entertainment category-social-media-!cn youtube netflix disney spotify tiktok tmdb telegram discord whatsapp slack	telegramcidr.txt
 Work	category-dev github gitlab docker jetbrains cloudflare microsoft-dev

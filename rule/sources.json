@@ -4,7 +4,11 @@
     "sha256": "af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc"
   },
   "clash_rules": {
-    "tag": "202612162234"
+    "tag": "202612162234",
+    "sha256": {
+      "lancidr.txt": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
+      "telegramcidr.txt": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0"
+    }
   },
   "rules": {
     "Advertising": {
@@ -36,6 +40,13 @@
       "surge": 1088,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 2
+    },
+    "GooglePlayCN": {
+      "clash": 3,
+      "surge": 49,
+      "clash_regex_skipped": 0,
+      "surge_regex_skipped": 0,
+      "surge_regex_converted": 2
     },
     "Platform": {
       "clash": 2436,
