@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612162203",
-    "sha256": "af10196111a0de56d070f39cc5eab6f8ae724f827ef4da226d74d4115cb930cc"
+    "tag": "202612172205",
+    "sha256": "3074cfdfdfd12cde82245f4de14cc1ffc12cdec8e677e056a7f3aa33c12daabe"
   },
   "clash_rules": {
-    "tag": "202612162234",
+    "tag": "202612172234",
     "sha256": {
       "lancidr.txt": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
       "telegramcidr.txt": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0"
@@ -18,8 +18,8 @@
       "surge_regex_skipped": 1
     },
     "Domestic": {
-      "clash": 6762,
-      "surge": 6759,
+      "clash": 8698,
+      "surge": 8695,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
@@ -36,8 +36,8 @@
       "surge_regex_skipped": 1
     },
     "Google": {
-      "clash": 1090,
-      "surge": 1088,
+      "clash": 970,
+      "surge": 968,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 2
     },
@@ -49,32 +49,32 @@
       "surge_regex_converted": 2
     },
     "Platform": {
-      "clash": 2436,
-      "surge": 2436,
+      "clash": 2386,
+      "surge": 2386,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 0
     },
     "Media": {
-      "clash": 2886,
-      "surge": 2876,
+      "clash": 2877,
+      "surge": 2867,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 10
     },
     "Work": {
-      "clash": 781,
-      "surge": 780,
+      "clash": 777,
+      "surge": 776,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 1
     },
     "Gaming": {
-      "clash": 887,
-      "surge": 884,
+      "clash": 885,
+      "surge": 882,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
     "Finance": {
-      "clash": 1319,
-      "surge": 1319,
+      "clash": 1317,
+      "surge": 1317,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 0
     },
