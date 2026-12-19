@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612172205",
-    "sha256": "3074cfdfdfd12cde82245f4de14cc1ffc12cdec8e677e056a7f3aa33c12daabe"
+    "tag": "202612182203",
+    "sha256": "c2ca0b42b2589dc224db3c9d7edc98c724b27e728b54207866a0689383b3a174"
   },
   "clash_rules": {
-    "tag": "202612172234",
+    "tag": "202612182234",
     "sha256": {
       "lancidr.txt": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
       "telegramcidr.txt": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0"
