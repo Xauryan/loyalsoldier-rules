@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612192203",
-    "sha256": "5432e15b638ea2a1166afe87ffe14deacec2ad221871a1a1aab2594da56bf28b"
+    "tag": "202612202206",
+    "sha256": "31d02d843e26c8d2cd99ddd914211b1c78bf70ebfac88ff77d27134ac8685602"
   },
   "clash_rules": {
-    "tag": "202612192234",
+    "tag": "202612202236",
     "sha256": {
       "lancidr.txt": "a5e833af11e66049c1b1e06dbb47aa3e02df2cea7fcdebf46b59fefb6087525a",
       "telegramcidr.txt": "328fca88c675763111c7f7585ec504e5c21ab9afb7a8ce6df33b7ac01b8a3ee0"
@@ -18,8 +18,8 @@
       "surge_regex_skipped": 1
     },
     "Domestic": {
-      "clash": 8700,
-      "surge": 8697,
+      "clash": 8707,
+      "surge": 8704,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
@@ -30,8 +30,8 @@
       "surge_regex_skipped": 1
     },
     "AI": {
-      "clash": 250,
-      "surge": 249,
+      "clash": 251,
+      "surge": 250,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 1
     },
@@ -55,8 +55,8 @@
       "surge_regex_skipped": 0
     },
     "Media": {
-      "clash": 2877,
-      "surge": 2867,
+      "clash": 2899,
+      "surge": 2889,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 10
     },
@@ -67,8 +67,8 @@
       "surge_regex_skipped": 1
     },
     "Gaming": {
-      "clash": 885,
-      "surge": 882,
+      "clash": 907,
+      "surge": 904,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },

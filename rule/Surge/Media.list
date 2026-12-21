@@ -208,6 +208,7 @@ DOMAIN,pubg1.battleye.com
 DOMAIN,pvr-hamivideo.cdn.hinet.net
 DOMAIN,q676790b.pmhcjk.com
 DOMAIN,radio.itunes.apple.com
+DOMAIN,riotgamespatcher-a.akamaihd.net
 DOMAIN,roblox-load-generator-configuration.s3.us-east-2.amazonaws.com
 DOMAIN,roblox-poc.global.ssl.fastly.net
 DOMAIN,robloxcorp.s.llnwi.net
@@ -417,6 +418,7 @@ DOMAIN-SUFFIX,applemusicconnect.com
 DOMAIN-SUFFIX,applemusicfestival.com
 DOMAIN-SUFFIX,applepodcasts.com
 DOMAIN-SUFFIX,appmedia.jp
+DOMAIN-SUFFIX,arcane.com
 DOMAIN-SUFFIX,archiveofourown.com
 DOMAIN-SUFFIX,archiveofourown.net
 DOMAIN-SUFFIX,archiveofourown.org
@@ -445,6 +447,7 @@ DOMAIN-SUFFIX,bahamut.com.tw
 DOMAIN-SUFFIX,bamgrid.com
 DOMAIN-SUFFIX,bamtech.net
 DOMAIN-SUFFIX,bandcamp.com
+DOMAIN-SUFFIX,bandletale.com
 DOMAIN-SUFFIX,bang-dream.com
 DOMAIN-SUFFIX,bangumi.tv
 DOMAIN-SUFFIX,battle.net
@@ -578,6 +581,7 @@ DOMAIN-SUFFIX,comicbushi-web.com
 DOMAIN-SUFFIX,commandandconquer.com
 DOMAIN-SUFFIX,comments.app
 DOMAIN-SUFFIX,como-hackearfacebook.com
+DOMAIN-SUFFIX,competetft.com
 DOMAIN-SUFFIX,conquerwithcharacter.com
 DOMAIN-SUFFIX,content-ause1-ur-discovery1.uplynk.com
 DOMAIN-SUFFIX,contest.com
@@ -832,6 +836,7 @@ DOMAIN-SUFFIX,electronicarts.fr
 DOMAIN-SUFFIX,elpionero.es
 DOMAIN-SUFFIX,embark-studios.com
 DOMAIN-SUFFIX,embark.games
+DOMAIN-SUFFIX,emea-competitiveops.com
 DOMAIN-SUFFIX,enlisted.net
 DOMAIN-SUFFIX,epicgames.com
 DOMAIN-SUFFIX,epicgames.dev
@@ -1355,6 +1360,7 @@ DOMAIN-SUFFIX,hbotvsales.com
 DOMAIN-SUFFIX,heaven-burns-red.com
 DOMAIN-SUFFIX,heroesofdragonage.com
 DOMAIN-SUFFIX,heroesofthestorm.com
+DOMAIN-SUFFIX,hextechmayhem.com
 DOMAIN-SUFFIX,hibiki-cast.jp
 DOMAIN-SUFFIX,hidive.com
 DOMAIN-SUFFIX,hifacebook.info
@@ -1996,6 +2002,8 @@ DOMAIN-SUFFIX,playmation.com
 DOMAIN-SUFFIX,playnintendo.com
 DOMAIN-SUFFIX,playoverwatch.com
 DOMAIN-SUFFIX,playparagon.com
+DOMAIN-SUFFIX,playriftbound.com
+DOMAIN-SUFFIX,playruneterra.com
 DOMAIN-SUFFIX,playshow.io
 DOMAIN-SUFFIX,playshowtv.com
 DOMAIN-SUFFIX,playstation
@@ -2085,6 +2093,7 @@ DOMAIN-SUFFIX,rbxcdn.com
 DOMAIN-SUFFIX,rbxinfra.net
 DOMAIN-SUFFIX,rbxlabs.com
 DOMAIN-SUFFIX,rbxtrk.com
+DOMAIN-SUFFIX,rdatasrv.net
 DOMAIN-SUFFIX,reachthefinals.com
 DOMAIN-SUFFIX,reachtheworldonfacebook.com
 DOMAIN-SUFFIX,realityscan.com
@@ -2101,20 +2110,27 @@ DOMAIN-SUFFIX,restream-media.net
 DOMAIN-SUFFIX,restream.ru
 DOMAIN-SUFFIX,revuestarlight.com
 DOMAIN-SUFFIX,rewrite-anime.tv
+DOMAIN-SUFFIX,rgmerch.io
 DOMAIN-SUFFIX,rgpub.io
 DOMAIN-SUFFIX,riot-games.com
+DOMAIN-SUFFIX,riot-store.co.kr
 DOMAIN-SUFFIX,riot.com
 DOMAIN-SUFFIX,riot.net
+DOMAIN-SUFFIX,riotcdn.com
 DOMAIN-SUFFIX,riotcdn.net
+DOMAIN-SUFFIX,riotesports.com
+DOMAIN-SUFFIX,riotesportsdata.com
 DOMAIN-SUFFIX,riotforgegames.com
 DOMAIN-SUFFIX,riotgames.co.kr
 DOMAIN-SUFFIX,riotgames.com
 DOMAIN-SUFFIX,riotgames.info
+DOMAIN-SUFFIX,riotgames.io
 DOMAIN-SUFFIX,riotgames.jp
 DOMAIN-SUFFIX,riotgames.net
 DOMAIN-SUFFIX,riotgames.tv
 DOMAIN-SUFFIX,riotpin.com
 DOMAIN-SUFFIX,riotpoints.com
+DOMAIN-SUFFIX,riotsports.com
 DOMAIN-SUFFIX,ro-blox.com
 DOMAIN-SUFFIX,roadblocks.com
 DOMAIN-SUFFIX,roblocks.com
@@ -2216,6 +2232,7 @@ DOMAIN-SUFFIX,snowmiku.com
 DOMAIN-SUFFIX,solidstate.com
 DOMAIN-SUFFIX,sonematic.net
 DOMAIN-SUFFIX,sonemic.com
+DOMAIN-SUFFIX,songofnunu.com
 DOMAIN-SUFFIX,sonyclassics.com
 DOMAIN-SUFFIX,sonyentertainmentnetwork.com
 DOMAIN-SUFFIX,sonypictures.com
@@ -2338,6 +2355,7 @@ DOMAIN-SUFFIX,take2games.com
 DOMAIN-SUFFIX,target.vk.ru
 DOMAIN-SUFFIX,tarkov.com
 DOMAIN-SUFFIX,tdesktop.com
+DOMAIN-SUFFIX,teamfighttactics.com
 DOMAIN-SUFFIX,teamneedforspeed.com
 DOMAIN-SUFFIX,teinon.net
 DOMAIN-SUFFIX,telega.one
@@ -2350,6 +2368,7 @@ DOMAIN-SUFFIX,telegram.space
 DOMAIN-SUFFIX,telesco.pe
 DOMAIN-SUFFIX,tellapart.com
 DOMAIN-SUFFIX,tellmewhygame.com
+DOMAIN-SUFFIX,tellstones.com
 DOMAIN-SUFFIX,terragraph.com
 DOMAIN-SUFFIX,tfbnw.net
 DOMAIN-SUFFIX,tg.dev
@@ -2362,6 +2381,7 @@ DOMAIN-SUFFIX,thefind.com
 DOMAIN-SUFFIX,thehulubraintrust.com
 DOMAIN-SUFFIX,theinstagramhack.com
 DOMAIN-SUFFIX,thelegendarystarfy.com
+DOMAIN-SUFFIX,themageseeker.com
 DOMAIN-SUFFIX,themarvelexperiencetour.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,thesims.com
@@ -2480,6 +2500,7 @@ DOMAIN-SUFFIX,userapi.com
 DOMAIN-SUFFIX,userapi.ru
 DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,uxzw.club
+DOMAIN-SUFFIX,valorantesports.com
 DOMAIN-SUFFIX,valve.net
 DOMAIN-SUFFIX,valvesoftware.com
 DOMAIN-SUFFIX,vhx.tv
@@ -2589,6 +2610,7 @@ DOMAIN-SUFFIX,wiisports.com
 DOMAIN-SUFFIX,wiisportsresort.com
 DOMAIN-SUFFIX,wiiugamepad.com
 DOMAIN-SUFFIX,wiivc.net
+DOMAIN-SUFFIX,wildriftesports.com
 DOMAIN-SUFFIX,wimpmusic.com
 DOMAIN-SUFFIX,wink.am
 DOMAIN-SUFFIX,wink.ru
