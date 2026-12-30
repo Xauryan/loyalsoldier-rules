@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612290344",
-    "sha256": "ec84273c9e8512618f0d0afd3b582034b35748b64d903990ba48eb7e9af694dd"
+    "tag": "202612300323",
+    "sha256": "24de91c4c32051e2f8425a6596b3575374b3afe5a1fd22379d394451d78c977e"
   },
   "clash_rules": {
-    "tag": "202612290353",
+    "tag": "202612300326",
     "sha256": {
       "lancidr.txt": "632b1022de09ee4829bdb3271a3d843c913b844e90596376669124d0cdbad55a",
       "telegramcidr.txt": "4672b9e1e3eb181c453c4d391b54acebd34a2818ec64befc76c0d7e7283693c0"
@@ -12,14 +12,14 @@
   },
   "rules": {
     "Advertising": {
-      "clash": 857,
-      "surge": 857,
+      "clash": 858,
+      "surge": 858,
       "clash_regex_skipped": 1,
       "surge_regex_skipped": 1
     },
     "Domestic": {
-      "clash": 8709,
-      "surge": 8706,
+      "clash": 8740,
+      "surge": 8737,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
@@ -30,14 +30,14 @@
       "surge_regex_skipped": 1
     },
     "AI": {
-      "clash": 256,
-      "surge": 255,
+      "clash": 257,
+      "surge": 256,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 1
     },
     "Google": {
-      "clash": 985,
-      "surge": 983,
+      "clash": 986,
+      "surge": 984,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 2
     },
@@ -49,32 +49,32 @@
       "surge_regex_converted": 2
     },
     "Platform": {
-      "clash": 2386,
-      "surge": 2386,
+      "clash": 2389,
+      "surge": 2388,
       "clash_regex_skipped": 0,
-      "surge_regex_skipped": 0
+      "surge_regex_skipped": 1
     },
     "Media": {
-      "clash": 2918,
-      "surge": 2908,
+      "clash": 2929,
+      "surge": 2919,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 10
     },
     "Work": {
-      "clash": 812,
-      "surge": 811,
+      "clash": 796,
+      "surge": 794,
       "clash_regex_skipped": 0,
-      "surge_regex_skipped": 1
+      "surge_regex_skipped": 2
     },
     "Gaming": {
-      "clash": 907,
-      "surge": 904,
+      "clash": 908,
+      "surge": 905,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 3
     },
     "Finance": {
-      "clash": 1523,
-      "surge": 1523,
+      "clash": 1525,
+      "surge": 1525,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 0
     },
