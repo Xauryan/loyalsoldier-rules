@@ -1,10 +1,10 @@
 {
   "geosite": {
-    "tag": "202612312203",
-    "sha256": "908330c5c5a0febb2049a21e38399638171241d2f8ddd8b8b71f42acad227243"
+    "tag": "202701012203",
+    "sha256": "6f3a7d722ac6f4f4b61acc68184cde8c098566f9c9928f20dfd4e36414f4ab33"
   },
   "clash_rules": {
-    "tag": "202612312235",
+    "tag": "202701012235",
     "sha256": {
       "lancidr.txt": "632b1022de09ee4829bdb3271a3d843c913b844e90596376669124d0cdbad55a",
       "telegramcidr.txt": "4672b9e1e3eb181c453c4d391b54acebd34a2818ec64befc76c0d7e7283693c0"
@@ -73,14 +73,14 @@
       "surge_regex_skipped": 3
     },
     "Finance": {
-      "clash": 1526,
-      "surge": 1526,
+      "clash": 1528,
+      "surge": 1528,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 0
     },
     "Download": {
-      "clash": 335,
-      "surge": 335,
+      "clash": 336,
+      "surge": 336,
       "clash_regex_skipped": 0,
       "surge_regex_skipped": 0
     }
